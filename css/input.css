@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+.split {
+    display: flex;
+    gap: 2em;
+
+}
+
+.col {
+    width: 50%;
+    /* background-color: red; */
+
+}
+
+/* ========== ADMIN DISPLAY ============== */
+
+.studentcard {
+    width: 18rem;
+    height: 18rem;
+    border-radius: 40px;
+    background: rgba(132, 200, 140, 0.18);
+    box-shadow: 9px 9px 17px #a6a6a6,
+        -9px -9px 17px #ffffff;
+    transition-duration: .5s;
+}
+
+.card_title {
+    text-align: center;
+    padding: .5em;
+    font-family: Poppins, sans-serif;
+    font-size: 1.5rem;
+    color: #0DA75D;
+    text-decoration: none;
+}
+
+.students {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4em;
+    margin-top: 50px;
+    font-size: 12px;
+}
+
+.studentcard a {
+    /* background-color: green; */
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: #0DA75D;
+    gap: 1em;
+}
+
+.studentcard:hover {
+    transform: scale(1.1);
+}
+
+
+.studentcard-info {
+    /* background-color: aqua; */
+    height: 25%;
+    width: 100%;
+}
+
+
+
+.no-data {
+    /* background-color: green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    font-size: 1.4em;
+}
+
+.top {
+    position: sticky;
+}
+
+
+
+.students_overzicht {
+    width: 100%;
+    padding: 3em;
+}
+
+.students {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3em;
+    justify-content: center;
+}
+
+.highlight{
+    border-radius: 5px;
+}
+
+
+
+
+
+
+.student-section {
+    width: 100%;
+    padding: 2em;
+
+}
+
+.student-header {
+    display: flex;
+    margin-top: -20px;
+    gap: 2em;
+    /* background-color: #599bb3; */
+    padding: 2em 0;
+
+
+}
+
+.student-header-image {
+    width: 10rem;
+    height: 10rem;
+    background-color: #0DA75D;
+    /* background-image: url("https://source.unsplash.com/random/200x200?sig=1"); */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    font-size: 3em;
+    border: 2px solid #FFF;
+}
+
+.student-header-info {
+    width: auto;
+    flex: 1;
+    font-size: 2em;
+    display: flex;
+    align-items: center;
+
+    /* background-color: green; */
+}
+
+.split.info-tab {
+    background: #D0F8E3;
+    padding: 2em 0;
+    border-radius: 0 0 10px 10px;
+}
+
+.field-label {
+    padding: .3em;
+    font-size: 1.2em;
+    margin: 4px;
+    margin-top: 8px;
+    margin-left: 35px;
+}
+
+.field-value {
+    padding: 0 0 .5em .3em;
+    margin: 5px;
+    margin-left: 35px;
+
+}
+
+h2 {
+    padding: .3em;
+    font-size: 28px;
+    margin-top: 5px;
+    margin-left: 30px;
+}
+
+button a {
+    color: black;
+    text-decoration: none;
+}
+
+button {
+    background-color: lime;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-left: 35px;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: transform .4s;
+}
+
+button:hover {
+    background-color: rgb(0, 165, 0);
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* ===== Tab Nav ===== */
+.student-tab-nav {
+    list-style-type: none;
+    display: flex;
+    position: relative;
+    background: #e4e4e4;
+    border-radius: 10px 10px 0 0;
+}
+
+.student-tab-nav::after {
+    display: flex;
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 90%;
+    height: 4px;
+    background-color: #0DA75D;
+    border-radius: 10px; /* Adjust the value as per your preference */
+}
+
+.student-tab-nav a {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 100%;
+    color: black;
+    margin-left: 55px;
+    text-decoration: none;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    display: flex;
+    font-size: 1.5em;
+}
+
+.student-tab-nav a:hover {
+    color: #0DA75D;
+}
+
+.student-tab-nav.active a {
+    color: green;
+}
